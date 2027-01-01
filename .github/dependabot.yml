@@ -5,11 +5,11 @@ updates:
     directory: "/"
     schedule:
       interval: "monthly"
-      day: "monday"
       time: "04:00"
+    # Not a version released in the last week: bad releases are mostly pulled by then.
+    cooldown:
+      default-days: 7
     open-pull-requests-limit: 5
-    reviewers:
-      - "knishioka"
     labels:
       - "dependencies"
       - "npm"
@@ -17,26 +17,30 @@ updates:
       prefix: "chore"
       include: "scope"
     groups:
-      npm-runtime-deps:
+      npm-minor-and-patch:
         patterns:
           - "*"
         update-types:
           - "minor"
           - "patch"
-    
-  # Enable security updates only for GitHub Actions
+
+  # GitHub Actions: one pull request a month
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "monthly"
-      day: "monday"
       time: "04:00"
+    # Not a version released in the last week: bad releases are mostly pulled by then.
+    cooldown:
+      default-days: 7
     open-pull-requests-limit: 3
-    reviewers:
-      - "knishioka"
     labels:
       - "dependencies"
       - "github-actions"
     commit-message:
       prefix: "ci"
       include: "scope"
+    groups:
+      github-actions:
+        patterns:
+          - "*"
