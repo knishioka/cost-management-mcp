@@ -37,19 +37,19 @@
   },
   "homepage": "https://github.com/knishioka/cost-management-mcp#readme",
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=22.0.0"
   },
   "type": "commonjs",
   "devDependencies": {
     "@modelcontextprotocol/sdk": "^1.32.3",
     "@types/jest": "^30.0.0",
-    "@types/node": "^24.9.2",
+    "@types/node": "^22.20.8",
     "@typescript-eslint/eslint-plugin": "^8.77.0",
     "@typescript-eslint/parser": "^8.34.0",
-    "eslint": "^9.39.0",
+    "eslint": "^10.17.0",
     "husky": "^9.1.7",
     "jest": "^30.5.2",
-    "lint-staged": "^16.2.6",
+    "lint-staged": "^17.7.1",
     "prettier": "^3.10.3",
     "ts-jest": "^29.4.15",
     "tsx": "^4.23.16",
@@ -59,7 +59,7 @@
     "@aws-sdk/client-cost-explorer": "^3.1197.0",
     "dotenv": "^17.4.2",
     "node-cache": "^5.1.2",
-    "openai": "^6.39.0",
+    "openai": "^7.82.1",
     "zod": "^4.6.7"
   },
   "overrides": {

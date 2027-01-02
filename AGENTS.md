@@ -18,7 +18,7 @@
 
 ### 1.2 Architecture Snapshot | アーキテクチャ概観
 
-- ランタイム: Node.js >= 18 (CIでは 18.x / 20.x をサポート)。
+- ランタイム: Node.js >= 22 (CIでは 22.x / 24.x を検証)。
 - 言語: TypeScript 5.x。CommonJS 出力 (`type: "commonjs"`)。
 - フレームワーク: MCP SDK (`@modelcontextprotocol/sdk`) を用いたツール定義。
 - テスト: Jest (ts-jest) によるユニット/統合テスト。カバレッジ収集は Codecov へ送信。

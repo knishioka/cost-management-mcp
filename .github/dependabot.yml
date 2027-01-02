@@ -23,6 +23,11 @@ updates:
         update-types:
           - "minor"
           - "patch"
+    ignore:
+      # The types follow the oldest Node.js version in package.json's engines.
+      - dependency-name: "@types/node"
+        update-types:
+          - "version-update:semver-major"
 
   # GitHub Actions: one pull request a month
   - package-ecosystem: "github-actions"
