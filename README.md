@@ -209,11 +209,11 @@ Example usage:
 
 ### Prerequisites
 
-- Node.js 18 or higher
+- Node.js 22 or higher
 - npm or yarn
 - Active accounts with the cloud providers you want to monitor
 
-CI currently verifies Node.js 18.x, 20.x, 22.x, and 24.x. Node.js 20.x is the
+CI currently verifies Node.js 22.x and 24.x. Node.js 22.x is the
 primary lane for coverage upload and representative build checks.
 
 ### Steps
@@ -795,8 +795,8 @@ We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) f
 ### Build & Test
 
 - **CI/CD**: Automated testing on push and PR
-- **Node Support**: Runtime floor is Node.js 18+. CI verifies 18.x, 20.x, 22.x,
-  and 24.x with 20.x as the primary lane for coverage upload and representative
+- **Node Support**: Runtime floor is Node.js 22+. CI verifies 22.x and
+  24.x with 22.x as the primary lane for coverage upload and representative
   build checks.
 - **Coverage**: Comprehensive test suite with coverage reporting
 
@@ -883,11 +883,11 @@ Claudeでの使用例：
 
 #### 前提条件
 
-- Node.js 18 以上
+- Node.js 22 以上
 - npm または yarn
 - 監視対象クラウドプロバイダーのアカウント
 
-CI は現在 Node.js 18.x / 20.x / 22.x / 24.x を検証しており、20.x を
+CI は現在 Node.js 22.x / 24.x を検証しており、22.x を
 カバレッジアップロードおよび代表的なビルド検証用の主要レーンとして扱います。
 
 ```bash
@@ -1034,8 +1034,8 @@ npm run typecheck
 ### ビルド＆テスト
 
 - **CI/CD**: プッシュとPR時の自動テスト
-- **Node サポート**: 動作要件（runtime floor）は Node.js 18+。CI は 18.x / 20.x / 22.x / 24.x を検証し、
-  20.x を主要なカバレッジアップロードおよびビルド検証用レーン（primary coverage lane）として扱います
+- **Node サポート**: 動作要件（runtime floor）は Node.js 22+。CI は 22.x / 24.x を検証し、
+  22.x を主要なカバレッジアップロードおよびビルド検証用レーン（primary coverage lane）として扱います
 - **カバレッジ**: カバレッジレポート付きの包括的なテストスイート
 
 ### セキュリティ
